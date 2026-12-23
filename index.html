@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Янтарный фронт</title>
+<meta name="claude:search" content="Янтарный фронт: оригинальная стратегия в реальном времени для телефона. Игрок строит базу, добывает янтарь, собирает армию и проходит кампанию из восьми миссий или свободные сражения против ИИ. Изометрическая 3D-графика, сенсорное управление, музыка, сохранения. Жанр: RTS, стратегия, строительство базы, танки.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0c2224">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@500;700;900&family=Sofia+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+<div id="app">
+  <div id="field"><canvas id="gl"></canvas><canvas id="ov"></canvas>
+    <div id="hud" hidden>
+      <div id="tl"><button id="bPause" aria-label="Пауза"><svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button><button id="bObj"><b id="oT"></b><span id="oS"></span></button></div>
+      <div id="boss" hidden><i></i></div>
+      <div id="powers"></div>
+      <div id="groups"></div>
+      <div id="cmds"></div>
+      <div id="info" hidden></div>
+      <div id="confirm" hidden><button id="cNo">Отмена</button><span id="cT"></span><button id="cOk" class="hot">Подтвердить</button></div>
+      <div id="say" hidden><div class="pt"></div><div><b></b><p></p></div></div>
+    </div>
+    <div id="toasts" aria-live="polite"></div>
+  </div>
+  <aside id="side" hidden>
+    <div id="top"><canvas id="map" width="200" height="200"></canvas><div id="res"><div id="money"><i></i><b>0</b></div><div id="pow"><i></i><span></span></div></div></div>
+    <div id="tabs"></div><div id="list"></div>
+  </aside>
+</div>
+<main id="scr"><section class="load"><h1>Янтарный фронт</h1><p id="ld">Разогреваем котлы</p></section></main>
+<script src="js/three.min.js"></script><script src="js/data.js"></script><script src="js/sim.js"></script><script src="js/missions.js"></script><script src="js/models.js"></script><script src="js/view.js"></script><script src="js/audio.js"></script><script src="js/art.js"></script><script src="js/ui.js"></script>
+</body>
+</html>

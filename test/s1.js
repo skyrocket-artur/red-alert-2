@@ -1,0 +1,2 @@
+const { open } = require('./shot'); (async () => { const O = process.argv[2]; const p = await open(890, 626); await p.waitForFunction(() => document.querySelector('.menu'), null, { timeout: 60000 }); await p.waitForTimeout(5000); await p.screenshot({ path: O + '/menu.png' });
+await p.evaluate(() => AF.dbg.play(0)); await p.waitForTimeout(6000); await p.screenshot({ path: O + '/m1.png' }); console.log(await p.evaluate(() => JSON.stringify({ t: AF.dbg.g.S.tick, calls: AF.dbg.V.r.info.render.calls, tri: AF.dbg.V.r.info.render.triangles }))); await p.close_(); })();

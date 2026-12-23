@@ -1,0 +1,6 @@
+# сборка: node test/build_offline.js
+offline/
+*.zip
+node_modules/
+.env*
+.DS_Store
